@@ -114,8 +114,34 @@ export const questions: Question[] = [
     categories: ["frontend", "fundamentos"],
   },
   {
+    id: "instanceof",
+    text: "¿Cómo funciona el operador instanceof y qué limitaciones tiene?",
+    categories: ["frontend", "fundamentos"],
+  },
+  {
+    id: "iife",
+    text: "¿Qué es una IIFE (Immediately Invoked Function Expression)?",
+    categories: ["frontend", "fundamentos"],
+    followUps: ["iife-use-cases"],
+  },
+  {
+    id: "iife-use-cases",
+    text: "¿Cuándo usarías una IIFE y cuándo preferirías otra alternativa moderna?",
+    categories: ["frontend", "fundamentos"],
+  },
+  {
+    id: "web-protocols",
+    text: "¿Cuáles son los protocolos web más comunes y para qué se usa cada uno?",
+    categories: ["fundamentos", "frontend", "backend"],
+  },
+  {
     id: "type-vs-interface",
     text: "¿Diferencia entre un type y una interface?",
+    categories: ["typescript"],
+  },
+  {
+    id: "typescript-unknown",
+    text: "¿Qué es unknown en TypeScript y en qué casos lo usarías en lugar de any?",
     categories: ["typescript"],
   },
 
@@ -147,7 +173,12 @@ export const questions: Question[] = [
     text: "¿Cómo protegerías datos sensibles en el lado del frontend? (pregunta abierta)",
     categories: ["frontend"],
   },
-  { id: "xss", text: "¿Qué es un XSS?", categories: ["frontend"] },
+  { id: "xss", text: "¿Qué es un XSS?", categories: ["frontend"], followUps: ["xss-prevention"] },
+  {
+    id: "xss-prevention",
+    text: "¿Qué prácticas de seguridad aplicarías para prevenir ataques XSS en una aplicación web?",
+    categories: ["frontend", "backend"],
+  },
   { id: "csrf", text: "¿Qué es un CSRF?", categories: ["frontend", "backend"] },
   { id: "csp", text: "¿Qué es un CSP (Content Security Policy)?", categories: ["frontend"] },
   {
@@ -169,6 +200,12 @@ export const questions: Question[] = [
     id: "ssr",
     text: "¿Qué es server side rendering (SSR)?",
     categories: ["frontend"],
+    followUps: ["ssr-hydration"],
+  },
+  {
+    id: "ssr-hydration",
+    text: "¿Qué es la hydration en SSR y qué problemas comunes pueden ocurrir?",
+    categories: ["frontend", "react"],
   },
   {
     id: "controlled-uncontrolled",
@@ -189,6 +226,17 @@ export const questions: Question[] = [
   },
   { id: "dom", text: "¿Qué es el DOM?", categories: ["frontend"] },
   { id: "virtual-dom", text: "¿Qué es el virtual DOM?", categories: ["frontend", "react"] },
+  {
+    id: "react-reconciliation",
+    text: "¿Qué es el proceso de reconciliación en React y cómo impacta el renderizado?",
+    categories: ["react", "frontend"],
+    followUps: ["react-fiber"],
+  },
+  {
+    id: "react-fiber",
+    text: "¿Qué es React Fiber y qué mejoras introduce sobre el reconciliador anterior?",
+    categories: ["react", "frontend"],
+  },
   { id: "synthetic-events", text: "¿Qué son los eventos sintéticos?", categories: ["react"] },
   { id: "hooks", text: "¿Qué son los hooks y para qué sirven?", categories: ["react"] },
   { id: "shadow-dom", text: "¿Qué es el shadow DOM?", categories: ["frontend"] },
@@ -210,6 +258,11 @@ export const questions: Question[] = [
     id: "usememo-usecallback",
     text: "¿Qué es useMemo y useCallback?",
     categories: ["react"],
+  },
+  {
+    id: "react-profiler-api",
+    text: "¿Qué es la API de React Profiler y cómo la usarías para identificar cuellos de botella?",
+    categories: ["react", "frontend"],
   },
   {
     id: "hoc",
@@ -289,6 +342,11 @@ export const questions: Question[] = [
   },
   { id: "module-exports", text: "¿Qué hace module.exports?", categories: ["node"] },
   {
+    id: "node-buffer",
+    text: "¿Qué es un Buffer en Node.js y en qué escenarios conviene usarlo?",
+    categories: ["node"],
+  },
+  {
     id: "libuv",
     text: "¿Qué es libuv y qué hace en Node?",
     categories: ["node"],
@@ -313,6 +371,11 @@ export const questions: Question[] = [
     id: "child-process",
     text: "¿Qué son spawn, exec y fork del módulo child_process?",
     categories: ["node"],
+  },
+  {
+    id: "node-performance",
+    text: "¿Cómo analizarías y mejorarías la performance de una aplicación en Node.js?",
+    categories: ["node", "arquitectura"],
   },
 
   // ── Bases de datos ────────────────────────────────────────────────────────
@@ -370,6 +433,11 @@ export const questions: Question[] = [
     id: "fire-and-forget",
     text: "¿Qué es el patrón fire-and-forget?",
     categories: ["system-design", "arquitectura"],
+  },
+  {
+    id: "long-polling",
+    text: "¿Qué es long polling y en qué escenarios de system design lo elegirías frente a WebSockets o SSE?",
+    categories: ["system-design", "backend"],
   },
 ];
 
